@@ -6,10 +6,10 @@
 
 <table>
   <tr>
-    <td align="center" width="150">
-      <img src="assets/avatar.png" alt="dbasitbdw avatar" width="120" />
+    <td align="center" valign="middle">
+      <img src="assets/avatar.png" alt="dbasitbdw avatar" width="100" />
     </td>
-    <td>
+    <td valign="middle">
       <h2>Hi, I'm Den Basit Al Badawi 👋</h2>
       <p>
         <strong>Infrastructure &amp; Cloud Engineer</strong> • <code>@dbasitbdw</code><br />
@@ -46,49 +46,43 @@
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="180">
+      <td align="center" width="240">
         <a href="https://dbasitbdw.my.id/progress">
           <img src="assets/projects/loom.png" alt="Loom" width="64" height="64" />
           <br />
           <strong>Loom</strong>
         </a>
         <br />
-        <sub>Role: Owner</sub>
-        <br />
-        <sub>🚧 In Progress</sub>
+        <sub>Role: Owner • 🚧 In Progress</sub>
       </td>
-      <td align="center" width="180">
+      <td align="center" width="240">
         <a href="https://dbasitbdw.my.id/progress">
           <img src="assets/projects/splice.png" alt="Splice" width="64" height="64" />
           <br />
           <strong>Splice</strong>
         </a>
         <br />
-        <sub>Role: Owner</sub>
-        <br />
-        <sub>🚧 In Progress</sub>
+        <sub>Role: Owner • 🚧 In Progress</sub>
       </td>
-      <td align="center" width="180">
+    </tr>
+    <tr>
+      <td align="center" width="240">
         <a href="https://dbasitbdw.my.id/progress">
           <img src="assets/projects/rove.png" alt="Rove" width="64" height="64" />
           <br />
           <strong>Rove</strong>
         </a>
         <br />
-        <sub>Role: Owner</sub>
-        <br />
-        <sub>🚧 In Progress</sub>
+        <sub>Role: Owner • 🚧 In Progress</sub>
       </td>
-      <td align="center" width="180">
+      <td align="center" width="240">
         <a href="https://dbasitbdw.my.id/progress">
           <img src="assets/projects/speclog.png" alt="Speclog" width="64" height="64" />
           <br />
           <strong>Speclog</strong>
         </a>
         <br />
-        <sub>Role: Owner</sub>
-        <br />
-        <sub>🚧 In Progress</sub>
+        <sub>Role: Owner • 🚧 In Progress</sub>
       </td>
     </tr>
   </table>
@@ -101,32 +95,34 @@
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="110">
+      <td align="center" width="160">
         <img src="assets/skills/ansible.png" alt="Ansible" width="64" height="64" />
         <br />
         <sub>Ansible</sub>
       </td>
-      <td align="center" width="110">
+      <td align="center" width="160">
         <img src="assets/skills/docker.png" alt="Docker" width="64" height="64" />
         <br />
         <sub>Docker</sub>
       </td>
-      <td align="center" width="110">
+      <td align="center" width="160">
         <img src="assets/skills/linux.png" alt="Linux" width="64" height="64" />
         <br />
         <sub>Linux</sub>
       </td>
-      <td align="center" width="110">
+    </tr>
+    <tr>
+      <td align="center" width="160">
         <img src="assets/skills/openstack.png" alt="OpenStack" width="64" height="64" />
         <br />
         <sub>OpenStack</sub>
       </td>
-      <td align="center" width="110">
+      <td align="center" width="160">
         <img src="assets/skills/ceph.png" alt="Ceph" width="64" height="64" />
         <br />
         <sub>Ceph</sub>
       </td>
-      <td align="center" width="110">
+      <td align="center" width="160">
         <img src="assets/skills/kubernetes.png" alt="Kubernetes" width="64" height="64" />
         <br />
         <sub>Kubernetes</sub>
