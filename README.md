@@ -4,38 +4,32 @@
 
 <br />
 
-<table>
-  <tr>
-    <td align="center" valign="middle">
-      <img src="assets/avatar.png" alt="dbasitbdw avatar" width="100" />
-    </td>
-    <td valign="middle">
-      <h2>Hi, I'm Den Basit Al Badawi 👋</h2>
-      <p>
-        <strong>Infrastructure &amp; Cloud Engineer</strong> • <code>@dbasitbdw</code><br />
-        Focused on Linux, automation, container orchestration, and distributed storage — currently building my own tools and platforms.
-      </p>
-      <p>
-        <a href="https://dbasitbdw.my.id">
-          <img src="assets/logo-d.jpg" alt="Portfolio" width="18" height="18" align="absmiddle" />
-          &nbsp;<strong>Portfolio</strong>
-        </a><br />
-        <a href="https://www.linkedin.com/in/dbasitbdw">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="18" height="18" align="absmiddle" />
-          &nbsp;<strong>LinkedIn</strong>
-        </a><br />
-        <a href="https://www.instagram.com/dbasitbdw">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" width="18" height="18" align="absmiddle" />
-          &nbsp;<strong>Instagram</strong>
-        </a><br />
-        📄&nbsp;<strong>CV</strong> —
-        <a href="https://dbasitbdw.my.id/cv/CV-Den-Basit-Al-Badawi-EN.pdf"><strong>English (EN)</strong></a>
-        &nbsp;|&nbsp;
-        <a href="https://dbasitbdw.my.id/cv/CV-Den-Basit-Al-Badawi-ID.pdf"><strong>Indonesia (ID)</strong></a>
-      </p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="assets/avatar.png" alt="dbasitbdw avatar" width="110" />
+  <h2>Hi, I'm Den Basit Al Badawi 👋</h2>
+  <p>
+    <strong>Infrastructure &amp; Cloud Engineer</strong> • <code>@dbasitbdw</code><br />
+    Focused on Linux, automation, container orchestration, and distributed storage — currently building my own tools and platforms.
+  </p>
+  <p>
+    <a href="https://dbasitbdw.my.id">
+      <img src="assets/logo-d.jpg" alt="Portfolio" width="18" height="18" align="absmiddle" />
+      &nbsp;<strong>Portfolio</strong>
+    </a><br />
+    <a href="https://www.linkedin.com/in/dbasitbdw">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="18" height="18" align="absmiddle" />
+      &nbsp;<strong>LinkedIn</strong>
+    </a><br />
+    <a href="https://www.instagram.com/dbasitbdw">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" width="18" height="18" align="absmiddle" />
+      &nbsp;<strong>Instagram</strong>
+    </a><br />
+    📄&nbsp;<strong>CV</strong> —
+    <a href="https://dbasitbdw.my.id/cv/CV-Den-Basit-Al-Badawi-EN.pdf"><strong>English (EN)</strong></a>
+    &nbsp;|&nbsp;
+    <a href="https://dbasitbdw.my.id/cv/CV-Den-Basit-Al-Badawi-ID.pdf"><strong>Indonesia (ID)</strong></a>
+  </p>
+</div>
 
 ---
 
